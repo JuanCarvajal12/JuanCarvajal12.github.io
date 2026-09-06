@@ -1,0 +1,213 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{tgpagella}
+\usepackage{microtype}
+\usepackage[a4paper,top=16mm,bottom=17mm,left=19mm,right=19mm,headheight=13pt,headsep=5mm,footskip=8mm]{geometry}
+\usepackage{xcolor}
+\usepackage{amssymb}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{hyperref}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{accent}{HTML}{173A5E}
+\definecolor{text}{HTML}{20252B}
+\definecolor{muted}{HTML}{5E6873}
+\definecolor{rule}{HTML}{A9B4BF}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdfauthor={Juan Pablo Carvajal Gonzalez},
+  pdftitle={Juan Pablo Carvajal Gonzalez - Academic Curriculum Vitae},
+  pdfsubject={Astronomy postdoctoral applications},
+  pdfkeywords={astronomy, astrophysics, dwarf galaxies, MUSE, curriculum vitae}
+}
+\urlstyle{same}
+
+\color{text}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+
+\titleformat{\section}
+  {\needspace{4\baselineskip}\large\bfseries\color{accent}}
+  {}{0pt}{}
+  [\vspace{2pt}\color{rule}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{muted}Juan P. Carvajal González}
+\fancyhead[R]{\footnotesize\color{muted}Academic Curriculum Vitae}
+\fancyfoot[C]{\footnotesize\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \fancyfoot[C]{\footnotesize\color{muted}\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\newcommand{\me}{\textbf{J. P. Carvajal}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+
+\newcommand{\entry}[4]{%
+  \needspace{3\baselineskip}%
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{30mm}@{}}
+    \textbf{#1} & \textcolor{muted}{#2} \\
+    \textit{#3} & \\
+  \end{tabularx}\par
+  \vspace{-1pt}#4\par\vspace{4pt}%
+}
+
+\newcommand{\cveducation}[3]{%
+  \needspace{5\baselineskip}%
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{48mm}@{}}
+    \textbf{#1} & \textcolor{muted}{#2}
+  \end{tabularx}\par
+  \vspace{-1pt}#3\par\vspace{6pt}%
+}
+
+\newcommand{\compactentry}[3]{%
+  \needspace{2\baselineskip}%
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{29mm}@{}}
+    #1 & \textcolor{muted}{#2}
+  \end{tabularx}\par
+  #3\par\vspace{3pt}%
+}
+
+\newcommand{\publication}[4]{%
+  #1 (#2). \href{#4}{\textit{#3}}.\par
+}
+
+\setlist[itemize]{leftmargin=1.3em,label=\textcolor{accent}{\raisebox{0.15ex}{\scriptsize$\blacktriangleright$}},itemsep=1.5pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\setlist[enumerate]{leftmargin=1.75em,label=\textcolor{accent}{\arabic*.},itemsep=4.5pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+\begin{center}
+  {\fontsize{23}{26}\selectfont\bfseries\color{accent}Juan Pablo Carvajal González}\par
+  \vspace{2pt}
+  {\small Ph.D. Candidate in Astrophysics \enspace\textcolor{rule}{|}\enspace Santiago, Chile}\par
+  \vspace{4pt}
+  {\small
+    \href{mailto:gjuanpablo@uc.cl}{gjuanpablo@uc.cl}
+    \enspace\textcolor{rule}{|}\enspace
+    \href{mailto:jcarvajal000@gmail.com}{jcarvajal000@gmail.com}
+    \enspace\textcolor{rule}{|}\enspace
+    \href{https://juancarvajal12.github.io}{juancarvajal12.github.io}
+    \\
+    \href{https://orcid.org/0000-0001-6584-7104}{ORCID 0000-0001-6584-7104}
+    \enspace\textcolor{rule}{|}\enspace
+    \href{https://ui.adsabs.harvard.edu/search/q=orcid:0000-0001-6584-7104}{NASA ADS}
+  }
+\end{center}
+
+\section{Research Profile}
+
+Observational astrophysicist studying the evolution of dwarf galaxies in groups and clusters. I combine VLT/MUSE integral-field spectroscopy with H\,{\sc i}, molecular-gas, ultraviolet, infrared, and optical data to reconstruct gas removal, star-formation suppression, kinematics, and chemical evolution. My broader work also spans spectroscopy and photometry of solar system minor planets and interstellar visitors.
+
+\section{Education}
+
+\cveducation{Ph.D. in Astrophysics}{\mbox{Mar 2023--Feb 2027 (expected)}}{Pontificia Universidad Cat\'olica de Chile, Santiago \enspace\textcolor{rule}{|}\enspace GPA: \textbf{6.9/7.0}.\par Thesis: \textit{Environmental Processing of First-Infall Dwarf Galaxies in the Fornax Cluster: A MUSE Perspective}.\par Adviser: Prof. Thomas H. Puzia.}
+
+\cveducation{B.Sc. in Astronomy}{Feb 2017--Nov 2022}{Universidad de Antioquia, Medellín, Colombia \enspace\textcolor{rule}{|}\enspace GPA: \textbf{4.44/5.00}.\par Thesis: \textit{Towards the Systematic Detection of Active Asteroid Candidates: A Photometric Method}.\par Adviser: Prof. Juan Carlos Mu\~noz-Cuartas.}
+
+\section{Selected Observational Research Programmes}
+
+\compactentry{\textbf{APEX/nFLASH230: Cold Molecular Gas in Fornax Dwarf Galaxies}}{2026B}{PI, CNTAC \texttt{CN2026B-86}; \textbf{74 h awarded} to measure CO(2--1) in 15 environmentally processed dwarfs.}
+
+\compactentry{\textbf{VLT/FORS2: Direct Abundances in Fornax Dwarfs}}{2026}{PI, programme \texttt{117.2AY1.001}; \textbf{21 h awarded} for blue multi-object spectroscopy of H\,{\sc ii} regions in five galaxies.}
+
+\compactentry{\textbf{VLT/MUSE: Stellar Stoppage in the Fornax Cluster}}{2025--2026}{PI, programme \texttt{116.290B.001}; spatially resolved spectroscopy of 13 cold-gas-rich, environmentally disturbed dwarfs, with seven targets executed and 13.6 h integrated on source.}
+
+\compactentry{\textbf{APEX/nFLASH230: Molecular Gas in NGC 1427A}}{2026A}{PI, programme \texttt{C-0117.F-9706C-2026}; \textbf{25 h awarded} for a five-point CO(2--1) experiment; observations completed, with a related paper in preparation.}
+
+\compactentry{\textbf{Additional roles:} delegated PI for completed VLT/MUSE programme \texttt{115.289G}, a 21 h survey of dwarf galaxies in the NGC~6744 group; co-investigator for VLT/MUSE programme \texttt{114.27CJ} in the Centaurus complex. My contribution to both programmes centers on MUSE data reduction and analysis.}{2024--2025}{}
+
+\section{Refereed Publications and Accepted Articles}
+
+\begin{enumerate}
+  \needspace{5\baselineskip}\item \publication{\me, Puzia, T. H., Blaña, M., et al.}{2026}{Tidal pre-conditioning and ram-pressure stripping in NGC 1427A: Deep VLT/MUSE spectroscopy and FUV-to-radio observations trace a Fornax Cluster dwarf in transformation. \textbf{A\&A, 712, A29}. \doi{10.1051/0004-6361/202659045}}{https://doi.org/10.1051/0004-6361/202659045}
+
+  \needspace{5\baselineskip}\item \publication{Fahrion, K., Hilker, M., Chaturvedi, A., \me, \& Puzia, T. H.}{2026}{The complex history of NGC 1427A revealed by its star clusters and star formation history. \textbf{A\&A, 712, A28}. \doi{10.1051/0004-6361/202659061}}{https://doi.org/10.1051/0004-6361/202659061}
+
+  \needspace{5\baselineskip}\item \publication{Luco, B., Puzia, T. H., Rahatgaonkar, R., \me, \& Nayak, P. K.}{2026}{Very Large Telescope observations of interstellar comet 3I/ATLAS III: High-resolution monitoring of CN and forbidden oxygen emission across the perihelion passage with ESPRESSO. \textbf{Accepted in A\&A}. \arxiv{2607.15355}}{https://arxiv.org/abs/2607.15355}
+
+  \needspace{5\baselineskip}\item \publication{Chandler, C. O., Bernardinelli, P. H., Jurić, M., et al. (Rubin Observatory team; including \me)}{2026}{NSF--DOE Vera C. Rubin Observatory observations of interstellar comet 3I/ATLAS (C/2025 N1). \textbf{ApJL, 1001, L35}. \doi{10.3847/2041-8213/ae4b3a}}{https://doi.org/10.3847/2041-8213/ae4b3a}
+
+  \needspace{5\baselineskip}\item \publication{Hutsemékers, D., Manfroid, J., et al. (including \me)}{2026}{Pre-perihelion evolution of the Ni\,{\sc i}/Fe\,{\sc i} abundance ratio in the coma of the interstellar comet 3I/ATLAS: From extreme to normal. \textbf{A\&A, 706, A43}. \doi{10.1051/0004-6361/202557484}}{https://doi.org/10.1051/0004-6361/202557484}
+
+  \needspace{5\baselineskip}\item \publication{Ordenes-Briceño, Y., Puzia, T. H., Eigenthaler, P., Blaña, M., \me, et al.}{2026}{The Next Generation Fornax Survey (NGFS). VIII. A support vector machine approach to disentangling globular clusters. \textbf{A\&A, 706, A368}. \doi{10.1051/0004-6361/202556455}}{https://doi.org/10.1051/0004-6361/202556455}
+
+  \needspace{5\baselineskip}\item \publication{Rahatgaonkar, R., \me, Puzia, T. H., et al.}{2025}{Very Large Telescope observations of interstellar comet 3I/ATLAS. II. From quiescence to glow: Dramatic rise of Ni\,{\sc i} emission and incipient CN outgassing at large heliocentric distances. \textbf{ApJL, 995, L34}. \doi{10.3847/2041-8213/ae1cbc}}{https://doi.org/10.3847/2041-8213/ae1cbc}
+
+  \needspace{5\baselineskip}\item \publication{Puzia, T. H., Rahatgaonkar, R., \me, Nayak, P. K., \& Luco, B.}{2025}{Spectral characteristics of interstellar object 3I/ATLAS from SOAR observations. \textbf{ApJL, 990, L27}. \doi{10.3847/2041-8213/adfa0b}}{https://doi.org/10.3847/2041-8213/adfa0b}
+
+  \needspace{5\baselineskip}\item \publication{\me, Bauer, F. E., Reyes-Jainaga, I., et al.}{2025}{Tuning into the spatial frequency space: Satellite and space debris detection in the ZTF alert stream. \textbf{A\&A, 697, A119}. \doi{10.1051/0004-6361/202452880}}{https://doi.org/10.1051/0004-6361/202452880}
+
+  \needspace{5\baselineskip}\item \publication{\me\ \& Muñoz-Cuartas, J. C.}{2023}{Towards the systematic detection of active asteroid candidates: A photometric method. \textbf{MNRAS, 521, 6075--6088}. \doi{10.1093/mnras/stad897}}{https://doi.org/10.1093/mnras/stad897}
+\end{enumerate}
+
+\section{Work in Preparation and Other Research Outputs}
+
+\begin{itemize}
+  \item \me\ et al. \textit{Stellar stoppage in the Fornax cluster: MUSE constraints on the gas-to-quiescence transition of dwarf galaxies}. First-author manuscript in preparation; homogeneous analysis of a 38-dwarf MUSE sample.
+  \item \me, Puzia, T. H., Galaz, G., Ordenes-Briceño, Y., Eigenthaler, P., \& Johnston, E. (2026). \href{https://doi.org/10.22201/ia.14052059p.2026.60.253}{\textit{Unveiling intermediate-redshift galaxy clusters within the Next Generation Fornax Survey}}. \textbf{RMxAC, 60, 258--278}; XVII Latin American Regional IAU Meeting proceedings.
+  \item \me\ et al. (2026). \href{https://doi.org/10.18727/archive/109}{\textit{Deep MUSE Mosaic of NGC 1427A in the Fornax Cluster}}: reduced and calibrated mosaic cube and white-light image. ESO Science Archive Phase 3 collection, \doi{10.18727/archive/109}.
+\end{itemize}
+
+\section{Honors and Fellowships}
+
+\compactentry{\textbf{First Place, Three Minute Thesis (3MT\textsuperscript{\textregistered}) UC 2026}, Pontificia Universidad Católica de Chile; selected to represent UC in the Universitas 21 international competition.}{2026}{}
+\compactentry{\textbf{Second Place, Natural Sciences}, 27th National Otto de Greiff Competition for Best Undergraduate Theses, Colombia.}{2025}{}
+\compactentry{\textbf{National Doctoral Scholarship}, Agencia Nacional de Investigación y Desarrollo (ANID), Chile.}{2024}{}
+\compactentry{\textbf{Best Graduate of the 2022 Astronomy cohort}, Universidad de Antioquia; recipient of the university postgraduate-study scholarship.}{2023}{}
+\compactentry{\textbf{Best Academic Student in Astronomy} (three distinctions), Universidad de Antioquia.}{2017, 2018, 2022}{}
+\compactentry{\textbf{Bronze Medal}, Third Latin American and Caribbean University Physics Olympiad, Havana, Cuba.}{2019}{}
+
+\section{Selected Research Talks}
+
+\compactentry{\textit{Early Environmental Transformation of Dwarf Galaxies in the Fornax Cluster}, research seminar, Universidad Andrés Bello, Santiago.}{Aug 2026}{}
+\compactentry{\href{https://www.hq.eso.org/public/djangoplicity/events/archive/site_embed/eso-santiago/?audience=s\&year=2026}{\textit{Early Environmental Transformation of Dwarf Galaxies in the Fornax Cluster: Insights from NGC 1427A}}, Thirty Minute Talk, European Southern Observatory, Santiago.}{May 2026}{}
+\compactentry{\href{https://astronomy.utexas.edu/events/cosmos-seminar/cosmos-seminar-37}{\textit{Early Environmental Transformation of Dwarf Galaxies in the Fornax Cluster: Insights from NGC 1427A}}, COSMOS Seminar, Department of Astronomy, University of Texas at Austin.}{Apr 2026}{}
+
+\section{Selected Conference Presentations}
+
+\compactentry{\textit{Probing Galaxy Evolution with the Next Generation Fornax Survey at $z<1$}, poster, LSST@LATAM, Universidad de La Serena.}{Jun 2024}{}
+\compactentry{\textit{Unveiling Intermediate-Redshift Galaxy Clusters in the Fornax Field with NGFS}, poster, XVII Latin American Regional IAU Meeting (LARIM), Montevideo, Uruguay.}{Nov 2023}{}
+
+\needspace{16\baselineskip}
+\section{Teaching and Mentoring}
+
+\entry{Teaching Assistant, AST0112 Astronomy}{Aug--Dec 2025}{Pontificia Universidad Católica de Chile}{Supported an English-language introductory astronomy course through problem-solving tutorials, review materials, assessment preparation, grading support, and student feedback.}
+
+\entry{Peer Academic Tutor}{Oct 2020--Oct 2021}{Universidad de Antioquia}{Volunteered through the Pares Académicos Solidarios programme, tutoring individuals and small groups in introductory physics and supporting first-year students' transition to university study.}
+
+\textbf{Pedagogical training:} Teaching Skills Development Workshop (VRI0007), UC Chile, 2024; Teaching Assistant Training Programme, UC Chile, 2025.
+
+\section{Academic Service and Outreach}
+
+\entry{Organizing Committee Member, RECA Education / BARCo}{Jan 2024--Jun 2025}{Red de Estudiantes Colombianos en Astronomía}{Co-designed hands-on astronomy activities and offline-friendly teaching materials for rural Colombian schools; coordinated with participating schools and supported teachers in implementing the programme. BARCo was funded by the \href{https://astro4dev.org/bringing-astronomy-to-rural-communities-of-colombia/}{IAU Office of Astronomy for Development}.}
+
+\entry{Administrative Assistant}{Mar 2024--Jan 2026}{Graduate School, Pontificia Universidad Católica de Chile}{Supported graduate-school events and student communications and prepared statistical summaries and feedback reports for academic programmes.}
+
+\vfill
+{\footnotesize\color{muted}Last updated: 13 August 2026. References are available upon request.}
+
+\end{document}
