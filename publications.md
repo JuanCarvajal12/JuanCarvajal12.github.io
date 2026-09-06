@@ -4,9 +4,10 @@ title: Publications
 permalink: /publications/
 ---
 
+# Publications
 
 For a complete and up-to-date list, see:
-- [NASA ADS](https://ui.adsabs.harvard.edu/search/fq=%7B!type%3D  aqp%20v%3D%24fq_database%7D&fq=%7B!type%3Daqp%20v%3D%24fq_author%7D&fq_author=(author_facet_hier%3A%221%2FCarvajal%2C%20J%2FCarvajal%2C%20J%20%20P%22%20OR%20author_facet_hier%3A%221%2FCarvajal%2C%20J%2FCarvajal%2C%20Juan%20Pablo%22%20OR%20author_facet_hier%3A%221%2FCarvajal%2C%20J%2FCarvajal%2C%20Juan%20P%22)&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&q=%20author%3A%22Juan%20Pablo%20Carvajal%22&sort=date%20desc%2C%20bibcode%20desc&p_=0)
+- [NASA ADS](https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq=%7B!type%3Daqp%20v%3D%24fq_author%7D&fq_author=(author_facet_hier%3A%221%2FCarvajal%2C%20J%2FCarvajal%2C%20J%20%20P%22%20OR%20author_facet_hier%3A%221%2FCarvajal%2C%20J%2FCarvajal%2C%20Juan%20Pablo%22%20OR%20author_facet_hier%3A%221%2FCarvajal%2C%20J%2FCarvajal%2C%20Juan%20P%22)&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&q=%20author%3A%22Juan%20Pablo%20Carvajal%22&sort=date%20desc%2C%20bibcode%20desc&p_=0)
 
 
 ---

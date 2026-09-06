@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  {%- include head.html -%}
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {%- include header.html -%}
+    <main id="main-content" class="page-content" tabindex="-1">
+      <div class="wrapper">
+        <div class="page-body{% if page.title %} page-{{ page.title | slugify }}{% else %} page-home{% endif %}">
+          {{ content }}
+        </div>
+      </div>
+    </main>
+    {%- include footer.html -%}
+  </body>
+</html>

@@ -12,11 +12,12 @@ I also collaborate on solar-system projects, including active asteroids and rece
 
 ---
 
-# Dwarf galaxy evolution
+## Dwarf galaxy evolution
 
 <figure class="wide-figure">
   <img src="{{ '/assets/img/ngc1427a_fig10_cartoon.png' | relative_url }}"
-       alt="Schematic evolutionary interpretation for NGC 1427A">
+       alt="Schematic evolutionary interpretation for NGC 1427A"
+       width="2044" height="1241" loading="lazy" decoding="async">
   <figcaption>
     Cartoon interpretation of NGC 1427A: earlier tidal pre-conditioning followed by ram-pressure stripping with a strong line-of-sight component.
   </figcaption>
@@ -52,7 +53,8 @@ NGC 1427A is the first benchmark object I studied in detail. It is a disturbed, 
 <div class="feature-row">
   <div class="feature-image">
     <img src="{{ '/assets/img/ngc1427a_fig3_hi_optical.png' | relative_url }}"
-         alt="NGC 1427A with MeerKAT H I contours">
+         alt="NGC 1427A with MeerKAT H I contours"
+       width="904" height="986" loading="lazy" decoding="async">
   </div>
 
   <div class="feature-text">
@@ -74,7 +76,8 @@ NGC 1427A is the first benchmark object I studied in detail. It is a disturbed, 
 <div class="feature-row reverse">
   <div class="feature-image">
     <img src="{{ '/assets/img/ngc1427a_figD1_kinematic_pa.png' | relative_url }}"
-         alt="Kinematic position angle comparison for NGC 1427A">
+         alt="Kinematic position angle comparison for NGC 1427A"
+       width="1800" height="1410" loading="lazy" decoding="async">
   </div>
 
   <div class="feature-text">
@@ -124,13 +127,14 @@ The aim is to characterize the pre-infall properties of dwarf galaxies formed in
 
 ---
 
-# Solar system science
+## Solar system science
 
 I also collaborate on solar-system projects. My earlier work focused on active asteroids, and more recently I contributed to spectroscopic studies of the interstellar object 3I/ATLAS.
 
 <figure class="wide-figure">
-  <img src="{{ '/assets/img/UC_team_photo.jpg' | relative_url }}"
-       alt="UC Chile solar system working group">
+  <img src="{{ '/assets/img/UC_team_photo-1440.webp' | relative_url }}"
+       alt="UC Chile solar system working group"
+       width="1440" height="1050" loading="lazy" decoding="async">
   <figcaption>
     The team at UC Chile that did the optical spectroscopy characterization of 3I/ATLAS.
   </figcaption>

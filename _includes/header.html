@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="wrapper header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      {% for path in site.header_pages %}
+        {% assign nav_page = site.pages | where: 'path', path | first %}
+        {% if nav_page.title %}
+          <a href="{{ nav_page.url | relative_url }}"{% if page.url == nav_page.url %} aria-current="page"{% endif %}>{{ nav_page.title | escape }}</a>
+        {% endif %}
+      {% endfor %}
+      <a class="nav-cv" href="{{ '/cv.pdf' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
