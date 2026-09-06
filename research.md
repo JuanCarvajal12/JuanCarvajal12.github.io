@@ -15,7 +15,7 @@ I also collaborate on solar-system projects, including active asteroids and rece
 ## Dwarf galaxy evolution
 
 <figure class="wide-figure">
-  <img src="{{ '/assets/img/ngc1427a_fig10_cartoon.png' | relative_url }}"
+  <img src="{{ '/assets/img/ngc1427a_fig10_cartoon_dark.svg' | relative_url }}"
        alt="Schematic evolutionary interpretation for NGC 1427A"
        width="2044" height="1241" loading="lazy" decoding="async">
   <figcaption>
@@ -52,7 +52,7 @@ NGC 1427A is the first benchmark object I studied in detail. It is a disturbed, 
 
 <div class="feature-row">
   <div class="feature-image">
-    <img src="{{ '/assets/img/ngc1427a_fig3_hi_optical.png' | relative_url }}"
+    <img src="{{ '/assets/img/ngc1427a_fig3_hi_optical_dark.svg' | relative_url }}"
          alt="NGC 1427A with MeerKAT H I contours"
        width="904" height="986" loading="lazy" decoding="async">
   </div>
@@ -75,7 +75,7 @@ NGC 1427A is the first benchmark object I studied in detail. It is a disturbed, 
 
 <div class="feature-row reverse">
   <div class="feature-image">
-    <img src="{{ '/assets/img/ngc1427a_figD1_kinematic_pa.png' | relative_url }}"
+    <img src="{{ '/assets/img/ngc1427a_figD1_kinematic_pa_dark.svg' | relative_url }}"
          alt="Kinematic position angle comparison for NGC 1427A"
        width="1800" height="1410" loading="lazy" decoding="async">
   </div>

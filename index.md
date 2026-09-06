@@ -19,9 +19,12 @@ layout: default
     </nav>
   </div>
   <figure class="profile-photo">
-    <img src="{{ '/assets/img/portrait-640.webp' | relative_url }}"
-         alt="Juan Pablo Carvajal González"
-         width="640" height="640" fetchpriority="high" decoding="async">
+    <div class="profile-crop">
+      <img src="{{ '/assets/img/portrait-3mt.webp' | relative_url }}"
+           alt="Juan Pablo Carvajal González presenting his research at 3MT UC"
+           title="Photo: César Dellepiane / UC"
+           width="1536" height="834" fetchpriority="high" decoding="async">
+    </div>
   </figure>
 </section>
 

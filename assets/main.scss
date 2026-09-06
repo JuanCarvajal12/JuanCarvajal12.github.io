@@ -61,6 +61,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
 .profile-role { max-width: 57ch; margin-bottom: 26px; color: var(--muted); font-size: 1rem; }
 .profile-photo { margin: 0; padding: 9px; border: 1px solid var(--line); border-radius: 5px; }
 .profile-photo img { display: block; width: 100%; aspect-ratio: 1; border-radius: 2px; }
+/* Approved stage-photo crop: (735, 65), 800 × 800 in the 2048 × 1112 source. */
+.profile-crop { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 2px; }
+.profile-crop img { position: absolute; width: 256%; max-width: none; height: auto; aspect-ratio: auto; left: -91.875%; top: -8.125%; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; margin: 0; font-size: 0.85rem; }
 .profile-links a { display: inline-block; padding-block: 8px; text-decoration: none; }
 .profile-links a:hover { text-decoration: underline; }
@@ -107,12 +110,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
 
 /* Publication rows distinguish authors, titles, and sources without extra UI. */
 .page-publications > ul { list-style: none; padding: 0; max-width: 90ch; }
-.page-publications > ul > li { padding: 26px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
-.page-publications > ul > li:first-child { padding-top: 6px; }
-.page-publications > ul > li:last-child { border-bottom: 0; padding-bottom: 0; }
+.page-publications > ul > li { color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+.page-publications > ul > li + li { margin-top: 20px; }
+.page-publications > h2 { margin-bottom: 18px; }
 .page-publications li p { margin-bottom: 0; }
-.page-publications li br + em { display: inline-block; margin-block: 8px; color: var(--heading); font-family: var(--serif); font-size: 1.3rem; font-style: normal; line-height: 1.5; }
-.page-publications li a { display: inline-block; padding-block: 6px; font-size: 0.85rem; }
+.page-publications li br + em { display: inline-block; margin-block: 3px; color: var(--heading); font-family: var(--serif); font-size: 1.15rem; font-style: normal; line-height: 1.4; }
+.page-publications li a { display: inline-block; padding-block: 2px; font-size: 0.85rem; }
 .site-footer { padding: 25px 0; border-top: 1px solid var(--line); }
 .footer-clean { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.78rem; color: var(--muted); }
 .footer-clean a { display: inline-block; padding-block: 6px; color: var(--muted); text-decoration: none; }
