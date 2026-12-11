@@ -91,11 +91,10 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
 .wide-figure { margin: 30px 0; }
 .wide-figure img { display: block; width: 100%; border-radius: 4px; }
 .wide-figure figcaption { margin-top: 12px; max-width: 85ch; color: var(--muted); font-size: 0.84rem; line-height: 1.6; }
-.research-grid, .outreach-grid, .recognition-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 32px 0; }
-.recognition-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.research-card, .outreach-card, .recognition-card { padding: 24px; background: var(--surface); border-top: 2px solid #658a80; border-radius: 0 0 4px 4px; font-size: 0.94rem; }
-.research-card h3, .outreach-card h3, .recognition-card h3 { font-size: 1.1rem; font-weight: 600; }
-.research-card p:last-child, .outreach-card p:last-child, .recognition-card p:last-child { margin-bottom: 0; }
+.research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 32px 0; }
+.research-card { padding: 24px; background: var(--surface); border-top: 2px solid #658a80; border-radius: 0 0 4px 4px; font-size: 0.94rem; }
+.research-card h3 { font-size: 1.1rem; font-weight: 600; }
+.research-card p:last-child { margin-bottom: 0; }
 .feature-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 44px; align-items: center; margin: 40px 0 52px; }
 .feature-row.reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
 .feature-row.reverse .feature-image { order: 2; }
@@ -108,10 +107,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
 .three-mt-feature blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 2px solid var(--accent); }
 .three-mt-feature blockquote p { margin-bottom: 0.5rem; color: var(--heading); font: 1.25rem/1.5 var(--serif); }
 .three-mt-feature blockquote footer { color: var(--muted); font-size: 0.875rem; }
-.digest-box, .outreach-hero { padding: 30px 34px; margin: 32px 0; border-left: 2px solid var(--accent); background: var(--surface); }
+.barco-project { max-width: 76ch; }
+.barco-project h3 { margin-block: 1.75rem 0.6rem; }
+.digest-box { padding: 30px 34px; margin: 32px 0; border-left: 2px solid var(--accent); background: var(--surface); }
 .digest-box > strong { display: block; margin-bottom: 16px; font-family: var(--serif); font-size: 1.65rem; font-weight: 400; }
-.digest-box p, .outreach-hero p { max-width: 76ch; }
-.digest-box p:last-child, .outreach-hero p:last-child { margin-bottom: 0; }
+.digest-box p { max-width: 76ch; }
+.digest-box p:last-child { margin-bottom: 0; }
 
 /* Publication rows distinguish authors, titles, and sources without extra UI. */
 .page-publications > ul { list-style: none; padding: 0; max-width: 90ch; }
@@ -132,8 +133,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
   .profile-heading h1 { font-size: 2.7rem; }
   .profile-bio { gap: 36px; }
   .site-nav { gap: 20px; }
-  .research-grid, .outreach-grid { gap: 14px; }
-  .research-card, .outreach-card { padding: 20px; }
+  .research-grid { gap: 14px; }
+  .research-card { padding: 20px; }
   .feature-row { gap: 28px; }
 }
 @media (max-width: 700px) {
@@ -152,11 +153,11 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
   .profile-bio { grid-template-columns: 1fr; gap: 24px; padding-top: 28px; margin-top: 32px; }
   .profile-bio .research-intro { font-size: 1.4rem; }
   .updates-section { margin-top: 38px; padding-top: 28px; }
-  .updates-grid, .research-grid, .outreach-grid, .recognition-grid, .feature-row, .feature-row.reverse { grid-template-columns: 1fr; }
+  .updates-grid, .research-grid, .feature-row, .feature-row.reverse { grid-template-columns: 1fr; }
   .feature-row.reverse .feature-image { order: initial; }
   .three-mt-feature figure { grid-row: 1; }
   .update-card { padding: 23px; }
-  .digest-box, .outreach-hero { padding: 24px; }
+  .digest-box { padding: 24px; }
   hr { margin-block: 36px; }
   .footer-clean { flex-direction: column; gap: 4px; }
 }
@@ -170,5 +171,5 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 52px 0; }
   .wrapper { width: 100%; }
   .site-header, .site-footer, .skip-link { display: none; }
   .page-content { padding: 0; }
-  .update-card, .research-card, .recognition-card, .outreach-card, figure { break-inside: avoid; }
+  .update-card, .research-card, figure { break-inside: avoid; }
 }
