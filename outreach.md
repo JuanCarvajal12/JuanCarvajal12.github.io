@@ -1,10 +1,41 @@
 ---
 layout: default
-title: Outreach
+title: Outreach and Communication
+nav_title: Outreach
 permalink: /outreach/
 ---
 
-# Outreach
+# Outreach and Communication
+
+<section aria-labelledby="three-minute-thesis">
+  <h2 id="three-minute-thesis">Three Minute Thesis</h2>
+  <div class="feature-row three-mt-feature">
+    <div class="feature-text">
+      <p>
+        “Imagine you’re an archaeologist holding a shard of pottery in your hand.” That was the opening line of my talk at UC Chile’s 2026 Three Minute Thesis final. Astronomy is very far fetched from the daily lives of most people. Much like how sociology of ancient civilizations is inferred by such small clues, I narrated how essentially photons help me infer how the smallest galaxies evolved in the most violent environments in the universe.
+      </p>
+      <p>
+        I spent days putting those three minutes into words. It took me even longer to learn them by heart. My friends, classmates and professors heard me rehearse dozens of times. I won the UC final and went on to represent UC Chile at Universitas 21.
+      </p>
+      <blockquote>
+        <p>“Communicating still isn’t one of my strengths, but now I’ve lost my excuse for not trying to do it well.”</p>
+        <footer>From <a href="https://es.linkedin.com/posts/juancarvajal12_descubrimientouc-activity-7493478609861414912-cb6o" target="_blank" rel="noopener">my LinkedIn reflection</a>, translated from Spanish</footer>
+      </blockquote>
+      <p class="link-row">
+        <a href="https://player.vimeo.com/video/1239780607?byline=0&amp;portrait=0&amp;title=0" target="_blank" rel="noopener">Watch my U21 talk</a>
+        <a href="https://visionuniversitaria.uc.cl/academia/juan-pablo-carvajal-unico-representante-chileno-en-la-final-internacional-3mt/" target="_blank" rel="noopener">Read my UC interview (in Spanish)</a>
+      </p>
+    </div>
+    <figure class="wide-figure">
+      <img src="{{ '/assets/img/portrait-3mt.webp' | relative_url }}"
+           alt="Juan Pablo Carvajal gesturing beside his galaxy slide as the timer reads 2:58"
+           width="1536" height="834" fetchpriority="high" decoding="sync">
+      <figcaption>On stage at the UC final, August 2026. Photo by <a href="https://astro.uc.cl/noticias/juan-pablo-carvajal-obtiene-primer-lugar-en-concurso-tesis-en-tres-minutos-uc-con-investigacion-sobre-galaxias-enanas/" target="_blank" rel="noopener">César Dellepiane / UC</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+---
 
 <div class="outreach-hero">
 

@@ -49,6 +49,29 @@ layout: default
 
   <div class="updates-grid">
     <article class="update-card">
+      <p class="update-date"><time datetime="2026-12">December 2026</time> · Competition</p>
+      <h3>Vote for my Three Minute Thesis</h3>
+      <p>
+        I’m representing UC Chile in the Universitas 21 final. If you enjoy my talk about dwarf galaxies, please choose <strong>Juan Pablo Carvajal</strong> on the People’s Choice Award ballot by <time datetime="2027-01-10">10 January 2027</time>.
+      </p>
+      <p class="link-row">
+        <a href="https://player.vimeo.com/video/1239780607?byline=0&amp;portrait=0&amp;title=0" target="_blank" rel="noopener">Watch my talk</a>
+        <a href="https://universitas21.com/opportunities/competitions/u21-3mt-2026-27-competition/" target="_blank" rel="noopener">Vote on the U21 website</a>
+      </p>
+    </article>
+
+    <article class="update-card">
+      <p class="update-date"><time datetime="2026-12-04">4 December 2026</time> · Conference</p>
+      <h3>Fornax dwarf galaxies at XVIII LARIM</h3>
+      <p>
+        At the Latin American Regional IAU Meeting in Cancún, Mexico, I spoke about how dwarf galaxies stop forming stars as they fall into the Fornax cluster. I compared 38 dwarfs, half of them with detectable cold gas.
+      </p>
+      <p class="link-row">
+        <a href="https://drive.google.com/file/d/11QQTyYamKHU1D4m6kmRWnf9uynWFUCip/view" target="_blank" rel="noopener">Book of abstracts (my talk is on p. 82)</a>
+      </p>
+    </article>
+
+    <article class="update-card">
       <p class="update-date"><time datetime="2026">2026</time> · Publication</p>
       <h3>NGC 1427A in transformation</h3>
       <p>
@@ -65,10 +88,11 @@ layout: default
       <p class="update-date"><time datetime="2026-08">August 2026</time> · Recognition</p>
       <h3>First place in 3MT UC 2026</h3>
       <p>
-        I won UC Chile's <strong>Three Minute Thesis (3MT)</strong> competition, presenting my doctoral research on environmental transformation in dwarf galaxies to a broad audience. I will represent UC Chile in the international Universitas 21 competition.
+        I won UC Chile's <strong>Three Minute Thesis (3MT)</strong> competition, presenting my doctoral research on environmental transformation in dwarf galaxies to a broad audience.
       </p>
       <p class="link-row">
         <a href="https://doctorados.uc.cl/noticia/juan-pablo-carvajal-se-queda-con-el-primer-lugar-del-3mt-uc-2026/" target="_blank" rel="noopener">Read UC Chile's announcement</a>
+        <a href="{{ '/outreach/' | relative_url }}#three-minute-thesis">How I prepared for 3MT</a>
       </p>
     </article>
   </div>
